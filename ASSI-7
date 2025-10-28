@@ -1,0 +1,64 @@
+     CONCEPT OF TESTING :
+
+
+1,Principles of testing ;
+
+      *Testing shows the presence of defects.
+      *Exhaustive testing impossible.
+      *Early testing save time & money.
+      *Defects cluster together.
+      *The pesticide paradox.
+      *Testing is context-dependent'
+      *The absence of error fallacy.
+
+
+2,TWO TYPES OF QUALITY ;
+
+      *QA-Quality assurance.
+      *QC-Quality control.
+
+
+      QA-Preventing defects.
+      QC-Correcting defects.
+
+3,TWO TYPES OF TESTING ;
+
+     *QA TESTING - Bugs free testing
+     *QC TESTING - Developers own code testing.
+
+
+4,SDLC : SOFTWARE DEVELOPMENT LIFE CYCLE ;
+
+      STAGE:1 - Planning and requirement analysis.
+      STAGE:2 - Defining requirements.
+      STAGE:3 - Design of manufacturing.
+
+                     *Develop the design.
+                     *HLD - High level design.
+                     *LHD - Low level design.
+
+      STAGE:4 - Developing the coding.
+      STAGE:5 - Testing
+
+                     *System testing.
+                     *Manual testing.
+                     *Automated testing.
+
+      STAGE:6 - Deployment & maintenance.
+
+
+
+5,STLC : SOFTWARE TESTING LIFE CYCLE ;
+
+       *Requirement analysis.
+       *Testing planning.
+       *Test case development.
+       *Environment setup.
+       *Test execution.
+       *Test cycle closure.
+
+
+6,LEVEL DESIGN USERS:
+
+      *HLD: HIGH LEVEL DESIGN - ARCHITECTURE 
+      *LLD: LOW LEVEL DESIGN - ENGINNERS
